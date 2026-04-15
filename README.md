@@ -50,7 +50,9 @@ First, request enough processors (at least 576):
 
 `qsub -I -l select=16:ncpus=36:mpiprocs=36 -l walltime=01:00:00 -q main -A P93300012`
 
-Then, execure th following:
+If the job isn't starting, you might want to add "-l job_priority=premium".
+
+Then, execute the following:
 
 `make -f MRS/Makefile.run intel_all MEMORY=dynamic_symmetric LOG=`
 
